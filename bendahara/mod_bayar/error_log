@@ -1,0 +1,17 @@
+[02-Nov-2021 12:58:55 Asia/Jakarta] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, boolean given in /home/psbmtsnw/public_html/config/functions.crud.php on line 61
+[02-Nov-2021 12:58:55 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class 'Dompdf\Dompdf' not found in /home/psbmtsnw/public_html/adminppdb/mod_bayar/print_kwitansi.php:83
+Stack trace:
+#0 {main}
+  thrown in /home/psbmtsnw/public_html/adminppdb/mod_bayar/print_kwitansi.php on line 83
+[03-Nov-2021 00:37:12 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 48
+[03-Nov-2021 00:37:12 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 49
+[03-Nov-2021 00:38:17 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 48
+[03-Nov-2021 00:38:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 49
+[03-Nov-2021 00:39:17 Asia/Jakarta] PHP Warning:  mysqli_query(): Empty query in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 48
+[03-Nov-2021 00:39:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/psbmtsnw/public_html/adminppdb/mod_bayar/crud_bayar.php on line 49
+[24-Nov-2022 22:47:39 Asia/Jakarta] PHP Notice:  Undefined variable: user in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 58
+[24-Nov-2022 22:47:39 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 58
+[24-Nov-2022 22:47:39 Asia/Jakarta] PHP Notice:  Undefined variable: pesanWA in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 64
+[24-Nov-2022 22:47:57 Asia/Jakarta] PHP Notice:  Undefined variable: user in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 58
+[24-Nov-2022 22:47:57 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 58
+[24-Nov-2022 22:47:57 Asia/Jakarta] PHP Notice:  Undefined variable: pesanWA in /home/alfalaho/ppdb.alfalah.or.id/adminppdb/mod_bayar/crud_bayar.php on line 64
